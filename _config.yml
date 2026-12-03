@@ -24,7 +24,7 @@ position: PhD Student
 email: wnsdlqjtm@kaist.ac.kr
 description: >-
   I am a Ph.D. student at KAIST advised by [Prof. Sungjin Ahn](https://mlml.kaist.ac.kr/sungjinahn). Previously, I worked at Mila-Quebec AI Institute as a visiting student, collaborating with [Yoshua Bengio](https://yoshuabengio.org/)'s group and [LawZero](https://lawzero.org/en) team members. 
-  My long-term goal is to build agents that develop intelligence throughout their lifetime, as humans do. Toward this, I build machines that discover compositional structures from world experience and reason with them recurrently to generalize beyond experience. 
+  My long-term goal is to build agents that develop intelligence throughout their lifetime, as humans do. Toward this, I work on world models and compositional generalization, building machines that discover compositional structures from world experience and reason with them recurrently to generalize beyond experience. 
   Prior to my Ph.D., I received my MS from [KAIST](https://mlml.kaist.ac.kr/) under the supervision of Prof. Sungjin Ahn. Before entering academia, I worked for 4.5 years in industry, gaining practical experience in robotics at [Syscon Robotics](https://sysconrobotics.com/us/index.html) and AI at [Makinarocks](https://www.makinarocks.ai/en/).
 
 baseurl: "" # the subpath of your site, e.g. /blog
