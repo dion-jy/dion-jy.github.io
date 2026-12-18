@@ -1,3 +1,16 @@
+- id: recursive-em
+  title: "Recursive Reasoning as Amortizing the Other Half of EM"
+  venue: ICLR 2027
+  description: ""
+  equal_contribution:
+    - gyubin
+    - mingyu
+  authors:
+    - gyubin
+    - mingyu
+    - junyeob
+    - sungjin
+
 - id: gram
   title: "Generative Recursive Reasoning"
   venue: NeurIPS 2026
